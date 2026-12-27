@@ -10,3 +10,5 @@ Welcome to my portfolio! I'm a first-year B.Tech student interested in AI, machi
 - [Projects](projects.md)
 - [Interests](interests.md)
 - [Goals](goals.md)
+
+this is an incorrct update for git practice
